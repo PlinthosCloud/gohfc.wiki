@@ -1,1 +1,1 @@
-Welcome to the gohfc wiki!
+* [How to setup Hyperledger Fabric](https://github.com/CognitionFoundry/gohfc/wiki/Hyperledger-Fabric-developer-setup) 
